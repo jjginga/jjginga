@@ -1,39 +1,18 @@
-# Hello, I'm Joel 👋
+# Joel José Ginga
 
-## 🌟 About Me
-I am a software developer who thrives on challenges that encourage me to apply and expand my programming skills. I seek opportunities in environments that value creative thinking, innovation, and continuous learning. I am committed to contributing to projects that push the boundaries of what's possible, driving forward innovation and efficiency.
+*a marathon is a 12.2 km race with a 30 km warmup.*
 
-## 💻 Technologies & Tools
-- **Languages**: Java, SQL, JavaScript, python, C/C++
-- **Frameworks/Libraries**: Struts, some Spring
-- **Operating Systems**: Linux
-- **Tools**:  Git for version control, Jenkins for continuous integration, JIRA for project management, Confluence for documentation
+I am a software engineer striving to learn new things. I build back-end systems in Java and Spring for the banking sector in Lisbon. I use AI coding agents, and I answer for what they write. Before 2020 I worked as a chemical engineer.
 
+I am interested in AI, agents, algorithms, benchmarking, making things run faster, locking and transactions. I am currently working on my master's thesis at Universitat Rovira i Virgili, about shared memory for cooperating AI agents.
 
+## Projects
 
-## 📚 Education
-- **Informatics Engineering**, [Universidade Aberta](https://guiadoscursos.uab.pt/cursos/licenciatura-em-engenharia-informatica/?lang=en), 2021-2024
-- **Programming Bootcamp**, <Academia de Código_>, 2020
-- **Chemical Engineering**, [Universidade de Aveiro](https://www.ua.pt/en/), 1999-2007
+- [ferrolearn](https://github.com/jjginga/ferrolearn): some ML algorithms implemented from scratch in Rust + WebAssembly. I write about them [on my blog](https://jjginga.com/blog/2026/ferrolearn-series/).
+- [foot-on-track](https://github.com/jjginga/foot-on-track): an application to monitor running activities in real time, in Java and Spring Boot.
 
-## 📫 How to reach me
-- Email: **jjginga@gmail.com**
-- Site: <a href="https://jjginga.com" target="blank">**jjginga.com**</a>
-- LinkedIn: <a href="https://linkedin.com/in/jjginga" target="blank">**Linkedin**</a>
+## Find me
 
-## 📄 Know about my experiences
-- [![CV](https://img.shields.io/static/v1?label=CV&message=View%20My%20CV&color=blue)](https://jjginga.com/assets/pdf/cv_JJGinga_en.pdf)
+[jjginga.com](https://jjginga.com) · [LinkedIn](https://www.linkedin.com/in/jjginga) · jjginga@gmail.com
 
-
-## ⚡Fun Fact
-- Twice i finished last in a race
-
-## Language Proeficiency
-- Portuguese - Native
-- English - Fluent
-- Spanish - B2
-- German - A2
-
-## 📈 Stats
-[![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jjginga&theme=radical)](https://github.com/jjginga)
-
+Fun fact: twice I finished last in a race.
